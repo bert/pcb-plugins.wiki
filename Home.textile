@@ -16,3 +16,7 @@ For more information inquire at the geda project user
 mailing list (http://geda.seul.org/mailinglist/index.html)
 
 Kind regards, have fun and the usual YMMV disclaimers apply.
+
+<hr>
+Last update: April 26th, 2015.
+<hr>
